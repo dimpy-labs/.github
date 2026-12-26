@@ -24,7 +24,7 @@ Dimpy Labs is based in New Jersey. It was founded in 2026 by Ethan Sachdeva to b
 
 | | Product | What it does | Status |
 |:-:|---|---|---|
-| 💬 | **[Dimpy](https://meetdimpy.us)** | Your semester, texted to you first. Dimpy reads your Canvas and texts you before every exam and due date. No app to download. | 🟢 Spring pilot, Jan 26 to Mar 6, 2027 |
+| 💬 | **[Dimpy](https://meetdimpy.us)** | Your semester, texted to you first. Dimpy reads your Canvas and texts you before every exam and due date. No app to download.|
 | 🃏 | **[Cramdeck](https://cramdeck.fyi)** | Free, open source flashcards. Make a set from your slides or PDFs, or connect your Claude or ChatGPT and have it write one. [See the code](https://github.com/dimpy-labs/cramdeck). | 🟢 Live |
 
 <br />
@@ -37,10 +37,7 @@ Dimpy Labs is based in New Jersey. It was founded in 2026 by Ethan Sachdeva to b
 
 <br />
 
-### 📍 Pilot details
 
-> **60 seats · iPhone only · free during the pilot, then $3.99 a month.**
-> Grab a spot at **[meetdimpy.us](https://meetdimpy.us)**.
 
 ---
 
